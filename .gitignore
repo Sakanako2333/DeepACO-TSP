@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Local editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime scratch files
+data/
+tmp/
+*.log
+
+# LaTeX intermediate files, if thesis source is added later
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.out
+*.run.xml
+*.thm
+*.toc
+*.synctex.gz
+

@@ -1,0 +1,15 @@
+--- DeepACO TSP Evaluation ---
+test_scale: TSP100
+checkpoint_scale: TSP100
+variant: confidence
+use_islands: False
+use_confidence_scaling: True
+use_local_search: True
+test_size: 30
+n_ants: 60
+iterations: 20
+mean: 8.270072
+std: 0.227500
+best: 7.642345
+worst: 8.716921
+elapsed_sec: 26.08
