@@ -24,9 +24,7 @@ The project studies how to solve Euclidean Traveling Salesman Problem (TSP) inst
 ├── main.py                     # Single evaluation entry point
 ├── run_ablation.py             # Batch ablation runner
 ├── summarize_results.py        # Result summarization script
-├── outputs/                    # Checkpoints and experimental result files
-├── figures/                    # Figures used in the thesis and defense
-└── docs/                       # Thesis PDF, defense slides, and defense script
+└── outputs/                    # Checkpoints and experimental result files
 ```
 
 ## Environment
@@ -107,12 +105,7 @@ The heterogeneous island model gives small but consistent improvements without c
 ## Included Artifacts
 
 - `outputs/`: JSON, TXT, CSV summaries and trained checkpoints.
-- `figures/`: result charts and architecture figure.
-- `docs/thesis.pdf`: final thesis PDF.
-- `docs/defense_slides.pptx`: defense PowerPoint.
-- `docs/defense_script_and_qa.md`: defense script and Q&A preparation notes.
 
 ## Notes
 
 This repository is intended for academic reproduction and thesis defense review. The implementation focuses on controlled ablation within the same codebase rather than absolute performance comparison across different training budgets or solver configurations.
-
